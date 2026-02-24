@@ -202,14 +202,14 @@ URL: /users/{userId}.
 
 ```json
 {
- “userName”: “Иван”,
-“phoneNumber”: “+79959986644”,
-“language”: “русский”,
-“notificationEnabled”: true,
-“theme”: “темная”,
-“isDriver”: false,
-“homeAddress”: “г. Москва, ул. Ленина, д. 1”,
-“workAddress”: “г. Москва, ул. Ленина, д. 1”
+    “userName”: “Иван”,
+    “phoneNumber”: “+79959986644”,
+    “language”: “русский”,
+    “notificationEnabled”: true,
+    “theme”: “темная”,
+    “isDriver”: false,
+    “homeAddress”: “г. Москва, ул. Ленина, д. 1”,
+    “workAddress”: “г. Москва, ул. Ленина, д. 1”
 }
 ```
 
@@ -249,11 +249,11 @@ URL: /cars.
 
 ```json
 {
- “carNumber”: “А012АА”,
-“vin”: “55в4а454аа5а”,
-“color”: “синий”,
-“owner”: “Иванов Иван Иванович”,
-“carStatus”: “на ремонте”
+    “carNumber”: “А012АА”,
+    “vin”: “55в4а454аа5а”,
+    “color”: “синий”,
+    “owner”: “Иванов Иван Иванович”,
+    “carStatus”: “на ремонте”
 }
 ```
 
@@ -269,7 +269,7 @@ URL: /cars.
 
 ```json
 {
-  “carId”: 123
+    “carId”: 123
 }
 ```
 
